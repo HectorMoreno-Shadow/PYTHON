@@ -11,7 +11,7 @@ def buscar_por_id(servidores, identificador):
     return None
 
 
-resultado = buscar_por_id(SERVIDORES, 102)
+resultado = buscar_por_id(SERVIDORES, 107)
 
 if resultado is not None:
     mostrar_inventario([resultado])
