@@ -20,4 +20,3 @@ def mostrar_inventario(servidores):
             f"{servidor['cpu']}%{'':<1} "
             f"{servidor['ram']}%"
         )
-mostrar_inventario(SERVIDORES)
